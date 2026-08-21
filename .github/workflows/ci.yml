@@ -18,6 +18,7 @@ jobs:
           python-version: "3.13"
       - run: python -m pip install --upgrade pip
       - run: python -m pip install "git+https://github.com/kingsokafor777-droid/agentproof-core.git@0c7f149bce6402cd4b91b08010a5a800b21f5d71"
+      - run: python -m pip install "git+https://github.com/kingsokafor777-droid/agentproof-otel.git@58c73b582211dc28f72e11e62f0e22ca816ac7fe"
       - run: python -m pip install ".[dev]"
       - run: ruff check .
       - run: ruff format --check .
@@ -37,6 +38,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install --upgrade pip
       - run: python -m pip install "git+https://github.com/kingsokafor777-droid/agentproof-core.git@0c7f149bce6402cd4b91b08010a5a800b21f5d71"
+      - run: python -m pip install "git+https://github.com/kingsokafor777-droid/agentproof-otel.git@58c73b582211dc28f72e11e62f0e22ca816ac7fe"
       - run: python -m pip install ".[dev]"
       - run: pytest
 
